@@ -3,88 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8faff">
-<meta name="description" content="Snapost per Android: scatta con un tag, invia foto e documenti al PC già organizzati e gestisci galleria e trasferimenti dal telefono.">
-<title>Snapost per Android — Scatta. Tagga. Invia.</title>
-<link rel="icon" href="assets/snaposticona.png">
-<link rel="stylesheet" href="assets/stile.css">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Snapost 2.0 per Android: un'unica app con modalità Personale e Team/Repository. Scatta, invia foto e documenti sul Wi-Fi locale. Zero cloud.">
+<title>Snapost per Android — Zero Cloud · v2.0</title>
+<link rel="icon" href="assets/v2/icon-personal.png">
+<link rel="stylesheet" href="assets/v2.css">
 <!-- GoatCounter: statistiche visite, privacy-friendly senza cookie -->
 <script data-goatcounter="https://snapost.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+
 <header class="topbar">
   <div class="container nav">
-    <a class="brand" href="index.html" aria-label="Snapost home"><img src="assets/snaposticona.png" alt=""><span>Snapost</span></a>
+    <a class="brand" href="index.html" aria-label="Snapost home">
+      <span class="brand-icons">
+        <img src="assets/v2/icon-personal.png" alt="Snapost Personale">
+        <img src="assets/v2/icon-team.png" alt="Snapost Team">
+      </span>
+      <span>Snapost</span>
+      <span class="brand-badge">v2.0</span>
+    </a>
     <nav class="navlinks" id="navlinks" aria-label="Navigazione principale">
-      <a href="index.html#funziona">Come funziona</a><a href="android.html" class="active">App Android</a><a href="windows.html">App Windows</a><a href="index.html#aziende">Per aziende</a><a href="index.html#faq">FAQ</a><a href="index.html#contatti">Contatti</a><a href="en.html" lang="en">English</a>
+      <a href="index.html#modalita">Due modalità</a>
+      <a href="index.html#windows">Windows</a>
+      <a href="android.html" style="color:var(--text);font-weight:600;">Android</a>
+      <a href="index.html#ecosistema">Ecosistema Zero</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="en.html" lang="en">English</a>
     </nav>
-    <a class="nav-cta btn windows" href="#download">Scarica per Windows <span aria-hidden="true">↓</span></a>
+    <a class="nav-cta" href="index.html#download">Scarica gratis ↓</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false">☰</button>
   </div>
 </header>
+
 <main>
-<section class="page-hero">
-  <div class="container page-hero-grid">
-    <div class="reveal">
-      <span class="app-badge">L'app Android</span>
-      <h1>Scatta. Tagga.<br>Invia.</h1>
-      <p>La fotocamera e i tag di Snapost in una schermata: scegli la destinazione prima dello scatto e la foto parte già organizzata.</p>
-      <p>Tutto quello che scatti resta sul telefono finché non decidi tu: invio immediato o coda da gestire con calma.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener">Scarica da Google Play <span aria-hidden="true">↗</span></a>
-        <a class="btn secondary" href="#funzioni">Vedi le funzioni</a>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">App Companion Android · v2.0.0</div>
+        <h1>Scatta. Tagga.<br><span>Invia al PC.</span></h1>
+        <p class="hero-copy">
+          Una sola app Android che si adatta automaticamente alla modalità del tuo PC Windows:
+          <strong>icona blu</strong> con Tag liberi in modalità Personale, <strong>icona oro</strong> con barra a 3 livelli in modalità Team / Repository.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener"
+             data-goatcounter-click="download-snapost-android-page" data-goatcounter-no-session="1">
+            Apri Google Play ↗
+          </a>
+          <a class="btn btn-ghost" href="index.html#download">Serve anche l'app Windows</a>
+        </div>
+        <div class="hero-checks">
+          <span><span class="check">✓</span><strong>Foto e documenti</strong> (PDF, Excel, Word, TXT) in entrambe le direzioni</span>
+          <span><span class="check">✓</span><strong>Code separate</strong> tra Personale e Team: nessun file mescolato</span>
+          <span><span class="check">✓</span><strong>Tag illimitati gratuiti</strong>, zero pubblicità, tema scuro unificato</span>
+        </div>
+      </div>
+
+      <div class="media-card" style="max-width:320px;margin:0 auto;">
+        <img src="assets/android-main.png" alt="Snapost per Android: schermata di scatto" style="border-radius:12px;">
+        <div class="media-caption">
+          <span>Schermata di scatto</span>
+          <span style="color:var(--gold);font-weight:700;">Android v2.0</span>
+        </div>
       </div>
     </div>
-    <div class="reveal">
-      <figure class="shot phone" style="max-width:300px;margin:0 auto"><a href="assets/android-main.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot della schermata di scatto"><img src="assets/android-main.png" alt="Snapost per Android: schermata di scatto con tag attivo, contatore coda e pulsanti invio"></a></figure>
+  </section>
+
+  <section class="section section-alt" id="schermate">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Schermate</div>
+        <h2>L'app in immagini.</h2>
+        <p>Clicca su uno screenshot per ingrandirlo. <em>(A breve aggiorneremo anche gli screenshot con il nuovo tema scuro v2.0.)</em></p>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-card phone" data-full="assets/android-scatto.png">
+          <img src="assets/android-scatto.png" alt="Schermata di scatto">
+          <figcaption><strong>Scatto rapido</strong>Tag attivo, qualità SD/HD/HQ, flash e invio auto/manuale.</figcaption>
+        </figure>
+        <figure class="shot-card phone" data-full="assets/android-tag.png">
+          <img src="assets/android-tag.png" alt="Scelta tag">
+          <figcaption><strong>Scelta destinazione</strong>Tag con icone o selettore a 3 livelli Progetto › Settore › Sezione.</figcaption>
+        </figure>
+        <figure class="shot-card phone" data-full="assets/android-galleria.png">
+          <img src="assets/android-galleria.png" alt="Galleria app">
+          <figcaption><strong>Galleria integrata</strong>Raggruppata per tag/destinazione, con selezione multipla e note.</figcaption>
+        </figure>
+        <figure class="shot-card phone" data-full="assets/android-galleria-telefono.png">
+          <img src="assets/android-galleria-telefono.png" alt="Cartella Snapost nel telefono">
+          <figcaption><strong>Copia su telefono</strong>Immagini in <code>Pictures/Snapost</code>, documenti in <code>Download/Snapost</code>.</figcaption>
+        </figure>
+        <figure class="shot-card phone" data-full="assets/android-impostazioni.png">
+          <img src="assets/android-impostazioni.png" alt="Impostazioni Android">
+          <figcaption><strong>Impostazioni</strong>Abbinamento QR multi-PC, qualità, invio e trasferimento documenti.</figcaption>
+        </figure>
+        <figure class="shot-card phone" data-full="assets/android-benvenuto.png">
+          <img src="assets/android-benvenuto.png" alt="Primo avvio">
+          <figcaption><strong>Primo avvio</strong>Onboarding guidato con scansione QR in pochi secondi.</figcaption>
+        </figure>
+      </div>
     </div>
-  </div>
-</section>
-<section class="section" id="funzioni">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Cosa trovi nell'app</div><h2>Pensata per scattare, non per configurare.</h2><p>Tutte le funzioni a un tocco: tag, qualità, flash e modalità di invio sono sempre visibili nella schermata di scatto.</p></div>
-    <div class="feature-grid">
-      <article class="feature-card reveal"><div class="feature-icon">▣</div><h3>Scatto con tag</h3><p>Il tag attivo è sempre in vista: toccalo per cambiarlo e la prossima foto seguirà la nuova destinazione.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">✦</div><h3>Flash e qualità</h3><p>Flash automatico, sempre acceso o spento; tre livelli di qualità per bilanciare nitidezza e peso.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">⇄</div><h3>Invio subito o dopo</h3><p>Consegna immediata al PC o salvataggio in attesa: le foto in coda restano sul telefono e le invii quando vuoi.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">✎</div><h3>Anche i documenti</h3><p>Oltre alle foto, spedisci al PC PDF, documenti Word ed Excel e file di testo, con o senza tag.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">▤</div><h3>Galleria integrata</h3><p>Anteprima a tutto schermo, selezione multipla e note alle foto: commenti che ritrovi anche sul PC, nel dettaglio.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">◉</div><h3>Copia nella galleria</h3><p>Per ogni foto decidi se creare una copia anche nella galleria del telefono, anche a posteriori e senza duplicati.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">⇆</div><h3>Anche dal PC</h3><p>Le foto che invii dal computer arrivano direttamente nella galleria del telefono: pagina dedicata ai trasferimenti.</p></article>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guardala in azione</div>
+        <h2>Video di presentazione.</h2>
+        <p>Trenta secondi per vedere il flusso completo: scegli la destinazione, scatta, la foto arriva al PC.</p>
+      </div>
+      <div class="video-embed">
+        <iframe src="https://www.youtube-nocookie.com/embed/zbTTb5wLn_E" title="Snapost per Android — video di presentazione" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
     </div>
-  </div>
-</section>
-<section class="section steps-section">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Schermate</div><h2>L'app in immagini.</h2><p>Apri uno screenshot per vederlo ingrandito.</p></div>
-    <div class="gallery">
-      <figure class="shot phone reveal"><a href="assets/android-scatto.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot della schermata di scatto"><img src="assets/android-scatto.png" alt="Schermata di scatto: tag attivo in alto a destra, contatore foto in coda, pulsante di scatto centrale"></a><figcaption>Scatto con tag, flash e contatore coda sempre in vista</figcaption></figure>
-      <figure class="shot phone reveal"><a href="assets/android-tag.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot della scelta del tag"><img src="assets/android-tag.png" alt="Overlay 'Scegli il tag' con l'elenco dei tag: Casa, Lavoro, Sport, Vacanze"></a><figcaption>Scegli il tag di destinazione con un tocco: se il tag non ha un'icona, trovi il suo nome</figcaption></figure>
-      <figure class="shot phone reveal"><a href="assets/android-galleria.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot della galleria dell'app"><img src="assets/android-galleria.png" alt="Galleria dell'app divisa per tag, con selezione multipla e azioni su nota, salvataggio ed eliminazione"></a><figcaption>Galleria divisa per tag, con selezione multipla e note</figcaption></figure>
-      <figure class="shot phone reveal"><a href="assets/android-galleria-telefono.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot della cartella Snapost nella galleria del telefono"><img src="assets/android-galleria-telefono.png" alt="La cartella Snapost nella galleria di sistema del telefono, con le foto copiate"></a><figcaption>Le copie salvate compaiono nella galleria del telefono</figcaption></figure>
-      <figure class="shot phone reveal"><a href="assets/android-impostazioni.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot delle impostazioni"><img src="assets/android-impostazioni.png" alt="Impostazioni: invio dopo lo scatto, trasferimento rapido dalla galleria, copia in galleria del telefono"></a><figcaption>Impostazioni: invio, qualità e galleria sotto controllo</figcaption></figure>
-      <figure class="shot phone reveal"><a href="assets/android-benvenuto.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot del primo avvio"><img src="assets/android-benvenuto.png" alt="Primo avvio di Snapost: onboarding con il logo, scelta del nome del PC e abbinamento tramite QR"></a><figcaption>Primo avvio: dai un nome al PC e abbina con il QR</figcaption></figure>
-    </div>
-  </div>
-</section>
-<section class="section">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Guardala in azione</div><h2>Video di presentazione.</h2><p>Trenta secondi per vedere il flusso completo: scegli il tag, scatta, la foto arriva al PC.</p></div>
-    <div class="video-slot vertical reveal"><iframe src="https://www.youtube-nocookie.com/embed/zbTTb5wLn_E" title="Snapost per Android — video di presentazione" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-  </div>
-</section>
-<section class="section faq" id="download">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Scarica</div><h2>Snapost per Android.</h2><p>Disponibile su Google Play. Ricorda: per il flusso completo serve anche l'app gemella per Windows.</p></div>
-    <div class="cta-row" style="justify-content:center">
-      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener">Apri Google Play <span aria-hidden="true">↗</span></a>
-      <a class="btn windows" href="windows.html">Serve anche l'app Windows <span aria-hidden="true">↓</span></a>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-top"><div><a class="brand footer-brand" href="index.html"><img src="assets/snaposticona.png" alt=""><span>Snapost</span></a><p>Shoot. Send. Sorted.<br>Le tue foto, nel posto giusto.</p><div class="footer-social"><a class="ig" href="https://instagram.com/snapost.official" target="_blank" rel="noopener" aria-label="Instagram di Snapost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></a></div></div><div class="footer-links"><div class="footer-col"><strong>Scopri</strong><a href="index.html#funziona">Come funziona</a><a href="index.html#aziende">Per aziende</a><a href="index.html#download">Download</a></div><div class="footer-col"><strong>Le app</strong><a href="android.html">Snapost per Android</a><a href="windows.html">Snapost per Windows</a></div><div class="footer-col"><strong>Informazioni</strong><a href="index.html#faq">FAQ</a><a href="index.html#contatti">Contatti</a><a href="privacy.html">Privacy</a></div></div></div><div class="footer-bottom"><span>© 2026 Snapost · Software by L.A. VE</span><span>Shoot. Send. Sorted.</span></div></div></footer>
-<script src="assets/sito.js"></script>
+
+<footer>
+  <div class="container footer-row">
+    <div>
+      <strong>Snapost</strong> · Zero Cloud · Software by L.A. VE<br>
+      <span>Contatti e supporto: <a href="mailto:snapost.official@gmail.com" style="color:#60a5fa;">snapost.official@gmail.com</a></span>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="en.html" lang="en">English</a>
+      <a href="https://longhinandrea.github.io/ZEROCLOUDHUBWEB/" target="_blank" rel="noopener">ZeroCloudHub ↗</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script>
+const toggle = document.getElementById('menuToggle');
+const links = document.getElementById('navlinks');
+if (toggle && links) {
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightboxImg');
+document.querySelectorAll('.shot-card').forEach(card => {
+  card.addEventListener('click', () => {
+    lbImg.src = card.dataset.full;
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden', 'false');
+  });
+});
+lb.addEventListener('click', () => {
+  lb.classList.remove('open');
+  lb.setAttribute('aria-hidden', 'true');
+});
+</script>
 </body>
 </html>

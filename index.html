@@ -3,155 +3,311 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8faff">
-<meta name="description" content="Snapost: scatta dal telefono, assegna un tag e ritrovi foto e documenti sul PC già organizzati nella cartella giusta. App Android + app Windows.">
-<title>Snapost — Dallo scatto alla cartella giusta</title>
-<link rel="icon" href="assets/snaposticona.png">
-<link rel="stylesheet" href="assets/stile.css">
-<link rel="stylesheet" href="assets/stile-pro.css">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Snapost 2.0: un'unica app gratuita per trasferire e organizzare foto e documenti da Android a Windows via Wi-Fi locale. Zero cloud. Modalità Personale e Team/Repository insieme.">
+<title>Snapost 2.0 — Zero Cloud · Personale e Team in un'unica app</title>
+<link rel="icon" href="assets/v2/icon-personal.png">
+<link rel="stylesheet" href="assets/v2.css">
 <!-- GoatCounter: statistiche visite, privacy-friendly senza cookie -->
 <script data-goatcounter="https://snapost.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+
 <header class="topbar">
   <div class="container nav">
-    <a class="brand" href="index.html" aria-label="Snapost home"><img src="assets/snaposticona.png" alt=""><span>Snapost</span></a>
+    <a class="brand" href="index.html" aria-label="Snapost home">
+      <span class="brand-icons">
+        <img src="assets/v2/icon-personal.png" alt="Snapost Personale">
+        <img src="assets/v2/icon-team.png" alt="Snapost Team">
+      </span>
+      <span>Snapost</span>
+      <span class="brand-badge">v2.0</span>
+    </a>
     <nav class="navlinks" id="navlinks" aria-label="Navigazione principale">
-      <a href="#funziona">Come funziona</a><a href="android.html">App Android</a><a href="windows.html">App Windows</a><a href="#faq">FAQ</a><a href="#contatti">Contatti</a><a href="en.html" lang="en">English</a><a class="pro-pill" href="pro/index.html"><span class="pro-star" aria-hidden="true">★</span>SnapostPRO</a>
+      <a href="#modalita">Due modalità</a>
+      <a href="#windows">Windows</a>
+      <a href="android.html">Android</a>
+      <a href="#ecosistema">Ecosistema Zero</a>
+      <a href="#faq">FAQ</a>
+      <a href="en.html" lang="en">English</a>
     </nav>
-    <a class="nav-cta btn windows" href="#download">Scarica per Windows <span aria-hidden="true">↓</span></a>
+    <a class="nav-cta" href="#download">Scarica gratis ↓</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false">☰</button>
   </div>
 </header>
+
 <main>
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <div class="eyebrow">La foto giusta. Nel posto giusto.</div>
-      <h1>Dallo scatto<br>alla <span>cartella giusta.</span></h1>
-      <p class="hero-copy">Scatta dal telefono, assegna un tag e ritrovi la foto sul PC già organizzata. Senza passaggi inutili, senza cercarla dopo.</p>
-      <div class="hero-actions">
-        <a class="btn windows" href="#download">Scarica per Windows <span aria-hidden="true">↓</span></a>
-        <a class="btn secondary" href="#funziona">Come funziona</a>
-      </div>
-      <a class="pro-banner" href="pro/index.html"><span class="pro-banner-badge">PRO</span>Lavori per commessa o in team? <strong>Scopri SnapostPRO per aziende</strong><span class="pro-arrow" aria-hidden="true">→</span></a>
-      <div class="hero-store"><span>Disponibile su Google Play ·</span> <a href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener">scarica l'app →</a></div>
-      <div class="hero-note"><span class="check">✓</span> App Android + app Windows. Pensate per lavorare insieme.</div>
-      <div class="hero-note"><span class="check">✓</span><span>Le foto passano dalla <strong>tua rete locale</strong> (stesso Wi-Fi): dal telefono al PC, senza cloud e senza server esterni.</span></div>
-      <div class="hero-note"><span class="check">✓</span> Snapost è senza pubblicità.</div>
-    </div>
-    <div class="hero-art reveal">
-      <div class="art-card"><img src="assets/ecosistema.jpg" alt="Snapost collega telefono e PC per organizzare e trasferire le foto"></div>
-      <div class="art-float"><span class="tiny-dot"></span><strong>Scatta. Tagga. Ritrova.</strong>Le tue foto, già smistate.</div>
-    </div>
-  </div>
-</section>
-<div class="proof"><div class="container proof-row"><div class="proof-item"><span class="proof-icon">⌂</span><span><strong>Le tue cartelle</strong>, il tuo flusso</span></div><div class="proof-item"><span class="proof-icon">⇄</span><span>Scambio foto e documenti <strong>in entrambe le direzioni</strong></span></div><div class="proof-item"><span class="proof-icon">⌖</span><span>Tag per trovare le foto <strong>subito</strong></span></div><div class="proof-item"><span class="proof-icon">◉</span><span>Tu scegli cosa inviare e quando</span></div></div></div>
-<section class="section" id="funziona">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Un flusso semplice</div><h2>Due app. Un modo più ordinato di lavorare.</h2><p>Snapost affianca la fotocamera del telefono a un'app Windows che riceve e smista foto e documenti nei percorsi che hai scelto. E lo scambio non va in una sola direzione.</p></div>
-    <div class="feature-grid">
-      <article class="feature-card reveal"><div class="feature-icon">▣</div><h3>Scatta con un tag</h3><p>Scegli il tag prima dello scatto: casa, lavoro, un progetto o qualsiasi categoria ti sia utile.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">⇄</div><h3>Invia quando vuoi</h3><p>Invio automatico o manuale: le foto in attesa sono visibili e puoi gestire la coda dall'app.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">▤</div><h3>Ritrovale sul PC</h3><p>Ogni tag è collegato a una cartella del PC: le foto arrivano già al posto giusto, pronte per il tuo flusso.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">✎</div><h3>Non solo foto</h3><p>Trasferisci anche PDF, documenti Word ed Excel e file di testo: dal telefono al PC, pronti da aprire con il programma che li gestisce.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">⇆</div><h3>Dal PC al telefono</h3><p>Seleziona una o più foto sul PC e inviale al telefono: arrivano direttamente nella galleria, senza cavi.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">◉</div><h3>Galleria del telefono</h3><p>Per ogni foto decidi se creare una copia nella galleria del telefono, anche a posteriori e senza duplicati.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">⌗</div><h3>Più di un PC</h3><p>Abbina lo stesso telefono a più computer e scegli di volta in volta con quale scambiare le foto.</p></article>
-      <article class="feature-card reveal"><div class="feature-icon">✎</div><h3>Nota le foto</h3><p>Aggiungi un commento a qualsiasi foto, dal telefono o dal PC: la nota viaggia con l'immagine e la ritrovi nel dettaglio.</p></article>
-    </div>
-    <figure class="eco-demo reveal">
-      <video src="assets/snapost-ecosistema-demo.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Il sistema Snapost in movimento: il telefono e i PC si scambiano le foto"></video>
-      <figcaption>Il sistema in movimento: le foto viaggiano tra telefono e PC, in entrambe le direzioni.</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="section switch-section" id="automatico-manuale">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Tu comandi, sempre</div><h2>Automatico o manuale: decidi tu, su telefono e PC.</h2><p>Due interruttori, un solo principio: sei tu a scegliere se le foto volano da sole o aspettano il tuo OK.</p></div>
-    <figure class="switch-shot reveal">
-      <img src="assets/switch-auto-manuale.png" alt="Il telefono e l'app Windows di Snapost con evidenziati gli interruttori automatico/manuale" loading="lazy">
-      <figcaption>L'interruttore sul telefono (a sinistra) e quello sull'app Windows (a destra) funzionano allo stesso modo.</figcaption>
-    </figure>
-    <div class="switch-explain">
-      <article class="switch-card reveal">
-        <h3><span class="switch-dot phone"></span>Sul telefono</h3>
-        <p><strong>Automatico</strong>: la foto scattata parte subito verso il PC, senza toccare niente.</p>
-        <p><strong>Manuale</strong>: la foto resta nella galleria dell'app finché non la invii tu — la controlli, la ritagli o la scarti prima di farla partire.</p>
-      </article>
-      <article class="switch-card reveal">
-        <h3><span class="switch-dot pc"></span>Sul PC</h3>
-        <p><strong>Automatico</strong>: le foto ricevute vengono consegnate immediatamente nelle cartelle dei tag.</p>
-        <p><strong>Manuale</strong>: le foto aspettano nella Posta in arrivo e le consegni quando vuoi, magari dopo un ultimo controllo.</p>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section steps-section">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Si parte in pochi passaggi</div><h2>Da installata a pronta, senza complicazioni.</h2><p>Il collegamento iniziale avviene tra le due app sulla rete locale.</p></div>
-    <div class="steps">
-      <article class="step reveal"><h3>Installa entrambe le app</h3><p>Snapost sul telefono e Snapost per Windows sul PC che riceverà le foto.</p></article>
-      <article class="step reveal"><h3>Abbinale con il QR</h3><p>Apri il QR mostrato dall'app Windows e scansionalo con il telefono.</p></article>
-      <article class="step reveal"><h3>Crea i tag e scatta</h3><p>Associa i tag alle cartelle sul PC: da lì in poi, le foto seguono il percorso scelto.</p></article>
-    </div>
-  </div>
-</section>
-<section class="business" id="aziende">
-  <div class="container business-grid">
-    <div class="reveal">
-      <div class="eyebrow">SnapostPRO per professionisti e team</div>
-      <div class="prof-chips"><span>Architetto</span><span>Ingegnere</span><span>Geometra</span><span>Idraulico</span><span>Elettricista</span></div>
-      <h2>Lavori per commessa?<br>Su più cantieri? In team?</h2>
-      <p>SnapostPRO è la versione pensata per il tuo studio: il repository di rete organizzato su <strong>tre livelli</strong> — Progetto, Settore e Sezione — e un <strong>esplora file dedicato ai tuoi progetti</strong>, con funzioni speciali per gestire foto e documenti. Un vero documentale: sfogli l'albero delle commesse, apri un file e ritrovi tutto esattamente dove lo aspetti.</p>
-      <ul class="business-points"><li>Repository su 3 livelli: Progetto → Settore → Sezione, con i nomi veri delle tue commesse</li><li>Esplora progetti dedicato: foto e documenti sempre al posto giusto, consultabili a colpo d'occhio</li><li>Consegna nel repository che già usi, anche di rete: senza cavi, senza cloud</li></ul>
-      <a class="btn primary" href="pro/index.html">Scopri SnapostPRO <span>→</span></a>
-    </div>
-    <div class="case-card reveal">
-      <div class="case-label">Esempio di repository</div><h3>Dal cantiere alla cartella giusta.</h3>
-      <div class="team-scene">
-        <div class="scene-phone" aria-hidden="true"><div class="scene-shot"></div><div class="scene-snap"></div></div>
-        <div class="scene-link" aria-hidden="true"><span>scatto</span>→<span>consegna</span></div>
-        <div class="tree">
-          <div class="tree-head"><span class="crumb">←&nbsp;&nbsp;<b>\\NAS\Cantieri</b></span><span class="snap-badge">SnapostPRO</span></div>
-          <div class="tree-body">
-            <div class="tree-row lvl1"><i class="folder"></i>Cantiere Rossi · nuovo palazzo<span class="meta"><i class="thumb"></i><i class="thumb t2"></i></span></div>
-            <div class="tree-row lvl2"><i class="folder"></i>Ufficio tecnico<span class="meta"><i class="thumb"></i></span></div>
-            <div class="tree-row lvl3 sel"><i class="docfile"></i>Sezione impianti<span class="meta"><i class="thumb t3"></i><i class="thumb"></i></span></div>
-            <div class="tree-row lvl3"><i class="docfile"></i>Sezione murature<span class="meta"><i class="thumb t2"></i></span></div>
-            <div class="tree-row lvl1"><i class="folder"></i>Cantiere Bianchi · ristrutturazione<span class="meta"><i class="thumb t2"></i></span></div>
-            <div class="tree-row lvl2"><i class="folder"></i>Ufficio lavori<span class="meta"></span></div>
-            <div class="tree-row lvl3"><i class="docfile"></i>Sezione relazioni<span class="meta"><i class="thumb"></i></span></div>
-          </div>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Novità 2.0 · Ora unificata e 100% gratuita</div>
+        <h1>Scatta. Invia.<br><span>Tutto in ordine.</span></h1>
+        <p class="hero-copy">
+          <strong>Snapost</strong> e <strong>Snapost PRO</strong> si sono unite in una sola app gratuita.
+          Trasferisci e organizza foto e documenti da <strong>Android</strong> a <strong>Windows</strong> sul tuo Wi-Fi locale: zero cloud, zero cavi, zero abbonamenti.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Scarica ora ↓</a>
+          <a class="btn btn-ghost" href="#windows">Guarda gli screenshot</a>
+        </div>
+        <div class="hero-checks">
+          <span><span class="check">✓</span><strong>Modalità Personale + Team / Repository</strong> nella stessa app</span>
+          <span><span class="check">✓</span><strong>100% locale</strong> (porta 8095 Wi-Fi): i tuoi file non lasciano mai la rete</span>
+          <span><span class="check">✓</span><strong>Tag illimitati gratuiti</strong>, zero pubblicità, interfaccia IT / EN</span>
         </div>
       </div>
-      <p class="note-small">Esempio illustrativo: nomi dei cantieri e struttura delle cartelle sono completamente personalizzabili.</p>
+
+      <div class="media-card">
+        <video autoplay muted loop controls playsinline preload="auto" poster="assets/ecosistema.jpg">
+          <source src="assets/snapost-ecosistema-demo.mp4" type="video/mp4">
+        </video>
+        <div class="media-caption">
+          <span>Video demo — Snapost dal telefono al PC</span>
+          <span style="color:var(--gold);font-weight:700;">Zero Cloud</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF STRIP -->
+  <div class="proof">
+    <div class="container proof-row">
+      <div><strong>1 app unificata</strong> · Personale &amp; Team</div>
+      <div><strong>Bidirezionale</strong> · Telefono ⇄ PC (fino a 100 MB)</div>
+      <div><strong>Note EXIF</strong> · Viaggiano dentro i JPG</div>
+      <div><strong>100% gratuita</strong> · Nessun abbonamento</div>
     </div>
   </div>
-</section>
-<section class="section" id="download">
-  <div class="container">
-    <div class="section-head reveal"><div class="eyebrow">Comincia da qui</div><h2>Snapost lavora in coppia.</h2><p>Per usare il flusso completo, installa l'app Android e la sua compagna per Windows.</p></div>
-    <div class="download-grid">
-      <article class="download-card win reveal"><div class="feature-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><rect x="2" y="2" width="9.4" height="9.4" fill="#F25022"/><rect x="12.6" y="2" width="9.4" height="9.4" fill="#7FBA00"/><rect x="2" y="12.6" width="9.4" height="9.4" fill="#00A4EF"/><rect x="12.6" y="12.6" width="9.4" height="9.4" fill="#FFB900"/></svg></div><h3>Snapost per Windows</h3><p>Riceve le foto dal telefono, le organizza nelle cartelle dei tag e permette di gestire i trasferimenti in entrambe le direzioni.</p><a class="btn windows" href="download/Snapost_Setup_1.0.1.0.exe" download data-goatcounter-click="download-snapost-windows" data-goatcounter-no-session="1">Scarica l'app desktop · v1.0.1 <span aria-hidden="true">↓</span></a><a class="more-link" href="windows.html">Vedi la scheda dell'app →</a><small>App non ancora firmata: se SmartScreen la segnala come sospetta è un falso allarme — clicca Informazioni e poi Esegui comunque.</small></article>
-      <article class="download-card reveal"><div class="feature-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#3DDC84"><path d="M7.7 3.9 6 1.6c-.2-.2-.1-.5.1-.7.2-.2.5-.1.7.1l1.8 2.4c1-.3 2.1-.5 3.4-.5s2.4.2 3.4.5L17.2 1c.2-.2.5-.3.7-.1.2.2.3.5.1.7l-1.7 2.3c2.2 1.1 3.7 3 4 5.1H3.7c.3-2.1 1.8-4 4-5.1z"/><circle cx="8.4" cy="6.1" r="1" fill="#fff"/><circle cx="15.6" cy="6.1" r="1" fill="#fff"/><path d="M3 11.5c0-.8.7-1.5 1.5-1.5h15c.8 0 1.5.7 1.5 1.5v8c0 1.4-1.1 2.5-2.5 2.5h-13C4.1 22 3 20.9 3 19.5z"/></svg></div><h3>Snapost per Android</h3><p>Scatta, assegna tag, gestisci le foto e inviale al PC quando vuoi.</p><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener">Apri Google Play <span aria-hidden="true">↗</span></a><a class="more-link" href="android.html">Vedi la scheda dell'app →</a><small>Disponibile su Google Play. Per il flusso completo serve anche Snapost per Windows.</small></article>
+
+  <!-- DUE MODALITA -->
+  <section class="section" id="modalita">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Due anime, una sola app</div>
+        <h2>Scegli come lavorare sul PC. Android si adatta da solo.</h2>
+        <p>Passi da Personale a Team/Repository in qualsiasi momento: le due code restano ordinate e separate, mentre il telefono riconosce automaticamente la modalità via QR.</p>
+      </div>
+      <div class="modes-grid">
+        <article class="mode-card personal">
+          <div class="mode-top">
+            <img src="assets/v2/icon-personal.png" alt="Modalità Personale">
+            <div>
+              <span class="mode-pill">Modalità Personale</span>
+              <h3>Tag liberi per casa e lavoro</h3>
+            </div>
+          </div>
+          <ul>
+            <li>Ogni Tag punta a qualsiasi cartella del PC, anche su dischi diversi</li>
+            <li>Card con icone personalizzabili e badge foto in attesa</li>
+            <li>Posta in arrivo con miniature, selezione multipla e <em>Salva in…</em></li>
+            <li>Esplora file dedicato con radice per ogni Tag</li>
+          </ul>
+        </article>
+
+        <article class="mode-card team">
+          <div class="mode-top">
+            <img src="assets/v2/icon-team.png" alt="Modalità Team / Repository">
+            <div>
+              <span class="mode-pill">Modalità Team / Repository</span>
+              <h3>Archivio a 3 livelli per cantieri e uffici</h3>
+            </div>
+          </div>
+          <ul>
+            <li>Gerarchia condivisa <strong>Progetto › Settore › Sezione</strong> su PC o NAS</li>
+            <li>Ruoli utente (Admin, Utente, Ospite) e <strong>Log movimenti</strong></li>
+            <li>Modelli per clonare strutture progetto in un click</li>
+            <li>Android mostra automaticamente barra a 3 livelli e icona oro</li>
+          </ul>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
-<section class="section faq" id="faq">
-  <div class="container"><div class="section-head reveal"><div class="eyebrow">Domande frequenti</div><h2>Prima di iniziare.</h2></div>
-    <div class="faq-list">
-      <details class="faq-item reveal"><summary>Servono entrambe le app?</summary><p>Sì. L'app Windows è il punto di partenza di tutto: è lì che crei i tag, li associ alle cartelle e generi il QR per abbinare il telefono. L'app Android scatta e invia; l'app Windows riceve le foto e le smista nelle cartelle associate ai tag.</p></details>
-      <details class="faq-item reveal"><summary>Le app devono essere collegate alla stessa rete?</summary><p>Il collegamento e il trasferimento standard avvengono sulla rete locale. Il PC deve essere acceso e l'app desktop avviata per ricevere le foto.</p></details>
-      <details class="faq-item reveal"><summary>Posso usare tag diversi da quelli predefiniti?</summary><p>Sì. I tag rappresentano le categorie e le destinazioni che ti sono utili: crei quelli che vuoi, con nome, icona e cartella a scelta. Snapost è freemium: la versione gratuita include 4 tag; passando a Premium (4,99 €, acquisto unico) ne crei quanti ne vuoi.</p></details>
-      <details class="faq-item reveal"><summary>Snapost è già pronta per ogni rete aziendale?</summary><p>La compatibilità dipende dalla configurazione della rete e dalle policy IT: per un uso aziendale conviene verificare prima il contesto e i requisiti. In uscita SnapostPRO, configurabile su NAS per le aziende, con struttura multilivello e un'app di navigazione documentale dedicata.</p></details>
+  </section>
+
+  <!-- SCREENSHOT WINDOWS 2.0 -->
+  <section class="section section-alt" id="windows">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Nuova app Windows WPF-UI</div>
+        <h2>Veloce, pulita, tema chiaro e scuro.</h2>
+        <p>Clicca su qualsiasi immagine per ingrandirla.</p>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-card" data-full="assets/v2/posta_in_arrivo_personale_scuro.png">
+          <img src="assets/v2/posta_in_arrivo_personale_scuro.png" alt="Posta in arrivo tema scuro">
+          <figcaption><strong>Posta in arrivo (scuro)</strong>Miniature raggruppate, selezione multipla, toggle Automatico/Manuale e Live/Silent.</figcaption>
+        </figure>
+        <figure class="shot-card" data-full="assets/v2/posta_in_arrivo_personale.png">
+          <img src="assets/v2/posta_in_arrivo_personale.png" alt="Posta in arrivo tema chiaro">
+          <figcaption><strong>Posta in arrivo (chiaro)</strong>Tema chiaro ad alta leggibilità con cambio istantaneo.</figcaption>
+        </figure>
+        <figure class="shot-card" data-full="assets/v2/tag_personale.png">
+          <img src="assets/v2/tag_personale.png" alt="Gestione Tag">
+          <figcaption><strong>I tuoi Tag</strong>Card con icona, contatore in attesa e pannello di modifica rapido.</figcaption>
+        </figure>
+        <figure class="shot-card" data-full="assets/v2/esplora_file.png">
+          <img src="assets/v2/esplora_file.png" alt="Esplora file integrato">
+          <figcaption><strong>Esplora file integrato</strong>Vista Dettagli/Icone ultra-veloce, menu contestuale con note EXIF e Recenti.</figcaption>
+        </figure>
+        <figure class="shot-card" data-full="assets/v2/qrcode-personale.png">
+          <img src="assets/v2/qrcode-personale.png" alt="Abbinamento QR">
+          <figcaption><strong>Abbinamento QR</strong>Un solo codice configure IP, porta 8095, PIN e modalità su Android.</figcaption>
+        </figure>
+        <figure class="shot-card" data-full="assets/v2/storico_personale_scuro.png">
+          <img src="assets/v2/storico_personale_scuro.png" alt="Storico tema scuro">
+          <figcaption><strong>Storico &amp; Recupero</strong>Filtri per stato, ripristino foto scartate ed esportazione su disco.</figcaption>
+        </figure>
+      </div>
     </div>
-  </div>
-</section>
-<section class="final-cta" id="contatti"><div class="container"><div class="final-box reveal"><div class="eyebrow">Parliamone</div><h2>Scrivici, rispondiamo presto</h2><p>Domande, dubbi, idee su Snapost: raccontacelo qui. Se preferisci, puoi anche scrivere direttamente a <a class="contact-mail-inline" href="mailto:info@snapost.it">info@snapost.it</a>.</p><form class="contact-form" action="https://formspree.io/f/mppwbywd" method="POST"><input type="text" name="nome" placeholder="Il tuo nome" required autocomplete="name"><input type="email" name="email" placeholder="La tua email (per ricevere la risposta)" required autocomplete="email"><textarea name="messaggio" rows="5" placeholder="Come possiamo aiutarti?" required></textarea><input type="hidden" name="_subject" value="Nuovo messaggio dal sito snapost.it"><input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn primary" type="submit">Invia messaggio <span>→</span></button></form><p class="form-note">Nessuna iscrizione, nessuna newsletter: ricevi solo la nostra risposta.</p></div></div></section>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="section" id="download">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Download gratuito</div>
+        <h2>Scarica Snapost 2.0 su Windows e Android.</h2>
+        <p>Stiamo pubblicando la nuova versione unificata direttamente su <strong>Microsoft Store</strong> e <strong>Google Play</strong>.</p>
+      </div>
+      <div class="download-grid">
+        <article class="dl-card win">
+          <span class="dl-tag">Microsoft Store · In pubblicazione</span>
+          <h3>Snapost per Windows</h3>
+          <p>App desktop WPF (.NET 10) firmata e distribuita come pacchetto <strong>MSIX</strong> su Microsoft Store: installazione pulita, aggiornamenti automatici, zero falsi allarmi SmartScreen.</p>
+          <div class="dl-actions">
+            <a class="btn btn-primary" href="https://apps.microsoft.com/search?query=Snapost" target="_blank" rel="noopener"
+               data-goatcounter-click="download-snapost-microsoft-store" data-goatcounter-no-session="1">
+              Apri Microsoft Store ↗
+            </a>
+          </div>
+          <small>In certificazione sul Microsoft Store — sarà visibile tra poche ore. Compatibile con Windows 10 e Windows 11 (x64).</small>
+        </article>
+
+        <article class="dl-card android">
+          <span class="dl-tag">Google Play · v2.0.0 unificata</span>
+          <h3>Snapost per Android</h3>
+          <p>Una sola app companion con nuovo tema scuro, splash e onboarding a doppio logo, icone vettoriali e salvataggio documenti in <code>Download/Snapost</code>. Tag illimitati gratuiti.</p>
+          <div class="dl-actions">
+            <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.snapost.app" target="_blank" rel="noopener"
+               data-goatcounter-click="download-snapost-android-play" data-goatcounter-no-session="1">
+              Apri Google Play ↗
+            </a>
+            <a class="more-link" href="android.html">Scheda Android →</a>
+          </div>
+          <small>Sostituisce sia Snapost che Snapost PRO precedenti: il telefono si adatta automaticamente alla modalità del PC.</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO PRESENTAZIONE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guardalo in azione</div>
+        <h2>Snapost: scatta, tagga e organizza.</h2>
+        <p>Trenta secondi per vedere tutto il flusso reale: dal telefono al PC, già al posto giusto.</p>
+      </div>
+      <div class="video-embed">
+        <iframe src="https://www.youtube-nocookie.com/embed/zbTTb5wLn_E" title="Snapost scatta, tagga e organizza" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSISTEMA ZEROCLOUDHUB -->
+  <section class="section section-alt" id="ecosistema">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Ecosistema ZeroCloudHub</div>
+        <h2>La stessa filosofia Zero Cloud per tutta la tua attività.</h2>
+        <p>Oltre a Snapost, scopri le altre due app Windows + Android pensate per lavorare in rete locale, senza cloud né abbonamenti.</p>
+      </div>
+      <div class="eco-grid">
+        <a class="eco-card" href="https://longhinandrea.github.io/ZEROCLOUDHUBWEB/" target="_blank" rel="noopener">
+          <h3>StockHub Zero <span class="eco-badge">Magazzino LAN</span></h3>
+          <p>Gestione magazzino, barcode/QR e movimenti di carico/scarico da Android al PC Windows in rete locale. Semplice, veloce e senza costi mensili.</p>
+          <span class="more-link">Scopri su ZeroCloudHub →</span>
+        </a>
+        <a class="eco-card" href="https://longhinandrea.github.io/ZEROCLOUDHUBWEB/" target="_blank" rel="noopener">
+          <h3>GateHub Zero <span class="eco-badge">Presenze &amp; Accessi</span></h3>
+          <p>Kiosk presenze e controllo accessi locale con badge/QR e console amministratore integrata su Windows. Tutti i dati restano sul tuo PC.</p>
+          <span class="more-link">Scopri su ZeroCloudHub →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Domande frequenti</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Che fine ha fatto Snapost PRO?</summary>
+          <p>Con la versione 2.0 <strong>Snapost</strong> e <strong>Snapost PRO</strong> sono state unite in un'unica app gratuita. Dalla app Windows scegli liberamente tra modalità <em>Personale</em> e <em>Team / Repository</em>, e l'app Android si adatta automaticamente.</p>
+        </details>
+        <details>
+          <summary>È davvero gratuito e senza limiti sui tag?</summary>
+          <p>Sì. Questa versione 2.0 è completamente gratuita, senza pubblicità, senza abbonamenti e con tag illimitati sia in modalità Personale che Team.</p>
+        </details>
+        <details>
+          <summary>Le mie foto passano dal cloud?</summary>
+          <p>No. Telefono e PC parlano direttamente sulla tua rete Wi-Fi locale (porta TCP 8095). Nessun server esterno, nessun account obbligatorio.</p>
+        </details>
+        <details>
+          <summary>Posso inviare anche documenti (PDF, Excel, Word, TXT)?</summary>
+          <p>Sì, in entrambe le direzioni. Dal PC verso il telefono il limite è 100 MB per file: le immagini finiscono in <code>Pictures/Snapost</code> e i documenti in <code>Download/Snapost</code>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-top"><div><a class="brand footer-brand" href="index.html"><img src="assets/snaposticona.png" alt=""><span>Snapost</span></a><p>Shoot. Send. Sorted.<br>Le tue foto, nel posto giusto.</p><div class="footer-social"><a class="ig" href="https://instagram.com/snapost.official" target="_blank" rel="noopener" aria-label="Instagram di Snapost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></a></div></div><div class="footer-links"><div class="footer-col"><strong>Scopri</strong><a href="#funziona">Come funziona</a><a href="pro/index.html">SnapostPRO per aziende</a><a href="#download">Download</a></div><div class="footer-col"><strong>Le app</strong><a href="android.html">Snapost per Android</a><a href="windows.html">Snapost per Windows</a></div><div class="footer-col"><strong>Informazioni</strong><a href="#faq">FAQ</a><a href="#contatti">Contatti</a><a href="privacy.html">Privacy</a></div></div></div><div class="footer-bottom"><span>© 2026 Snapost · Software by L.A. VE</span><span>Shoot. Send. Sorted.</span></div></div></footer>
-<script src="assets/sito.js"></script>
+
+<footer id="contatti">
+  <div class="container footer-row">
+    <div>
+      <strong>Snapost</strong> · Zero Cloud · Software by L.A. VE<br>
+      <span>Contatti e supporto: <a href="mailto:snapost.official@gmail.com" style="color:#60a5fa;">snapost.official@gmail.com</a></span>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="privacy-en.html">Privacy (EN)</a>
+      <a href="android.html">App Android</a>
+      <a href="en.html" lang="en">English</a>
+      <a href="https://longhinandrea.github.io/ZEROCLOUDHUBWEB/" target="_blank" rel="noopener">ZeroCloudHub ↗</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script>
+const toggle = document.getElementById('menuToggle');
+const links = document.getElementById('navlinks');
+if (toggle && links) {
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightboxImg');
+document.querySelectorAll('.shot-card').forEach(card => {
+  card.addEventListener('click', () => {
+    lbImg.src = card.dataset.full;
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden', 'false');
+  });
+});
+lb.addEventListener('click', () => {
+  lb.classList.remove('open');
+  lb.setAttribute('aria-hidden', 'true');
+});
+</script>
 </body>
 </html>
